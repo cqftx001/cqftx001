@@ -8,7 +8,7 @@ reliability, scalability, and clean system design.
 My current interests include **backend engineering, distributed systems,
 and LLM-powered applications (agents, tool calling, RAG)**.
 
-Incoming **M.S. in Computer Science student at Georgia Tech** (Jan 2027 – Dec 2028).
+**M.S. in Computer Science student at Georgia Tech** (Jan 2027 – Dec 2028).
 
 Seeking a **Backend Engineering Internship in China** — available on-site for **6+ months**.
 
