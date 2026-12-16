@@ -10,7 +10,7 @@ and LLM-powered applications (agents, tool calling, RAG)**.
 
 **M.S. in Computer Science student at Georgia Tech** (Jan 2027 – Dec 2028).
 
-Seeking a **Backend Engineering Internship in China** — available on-site for **6+ months**.
+Seeking opportunities for **Backend Engineering Internship** — available on-site for **6+ months**.
 
 ---
 
