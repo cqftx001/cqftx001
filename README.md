@@ -1,34 +1,30 @@
-<!-- Header banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi,%20I'm%20Qifan%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=M.S.%20CS%20@%20Georgia%20Tech%20-%20Backend%20and%20LLM%20Agents&descAlignY=58&descSize=16" alt="header" />
-</p>
+### Hi, I'm Qifan 👋
 
-<!-- Typing intro -->
-<p align="center">
-  <a href="https://github.com/cqftx001">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=800&color=4FC3F7&center=true&vCenter=true&width=640&lines=High-concurrency+backends+with+Java+%26+Spring+Boot;Kafka+%C2%B7+Redis+Cluster+%C2%B7+MySQL+%C2%B7+PostgreSQL;LLM+agents%3A+tool+calling%2C+memory%2C+RAG;Load-tested+with+k6%2C+fault-injected+on+purpose" alt="typing intro" />
-  </a>
-</p>
+```console
+qifan@github:~$ whoami
+Qifan Chen · Backend & LLM Agent Engineer · Los Angeles, CA
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=cqftx001&style=flat-square&color=4FC3F7&label=Profile+Views" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/cqftx001?style=flat-square&color=4FC3F7&label=Followers" alt="followers" />
-  <img src="https://img.shields.io/github/stars/cqftx001?style=flat-square&color=4FC3F7&label=Stars&affiliations=OWNER" alt="stars" />
-</p>
+qifan@github:~$ cat education.txt
+M.S. Computer Science          Georgia Tech           Jan 2027 – Dec 2028
+M.S. Electrical Engineering    USC                    2023
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kevin99213"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+qifan@github:~$ cat focus.txt
+backend   Java · Spring Boot · Kafka · Redis · MySQL / PostgreSQL
+agents    agent loop · tool calling (MCP) · memory · RAG · evaluation
+habit     load-test against a baseline, inject faults, write down the limits
+
+qifan@github:~$ ./status
+open to Software Engineering Internships
+```
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=cqftx001&style=flat-square&color=2ea043&labelColor=0d1117&label=profile+views" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/cqftx001?style=flat-square&color=2ea043&labelColor=0d1117&label=followers" alt="followers" />
+  <img src="https://img.shields.io/github/stars/cqftx001?style=flat-square&color=2ea043&labelColor=0d1117&label=stars&affiliations=OWNER" alt="stars" />
+  <a href="https://www.linkedin.com/in/kevin99213"><img src="https://img.shields.io/badge/linkedin-kevin99213-2ea043?style=flat-square&labelColor=0d1117&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 ---
-
-### 🧑‍💻 About Me
-
-- 🎓 M.S. in Computer Science at **Georgia Tech** (Jan 2027 – Dec 2028) · M.S. in Electrical Engineering, **USC** (2023)
-- ⚙️ Backend-focused: **Java · Spring Boot**, caching, messaging, consistency under failure
-- 🤖 Building **LLM agents**: agent loops, tool calling (MCP), memory, RAG and evaluation
-- 🔍 I measure what I build: load tests against a baseline, fault injection, and written-down limits
-- 💼 Looking for **Software Engineering Internships**
 
 ### 🛠 Tech Stack
 
@@ -101,8 +97,3 @@
 ---
 
 <p align="center">U.S. Permanent Resident · Authorized to work without sponsorship.</p>
-
-<!-- Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="footer" />
-</p>
