@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi,%20I'm%20Qifan%20👋&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=M.S.%20CS%20@%20Georgia%20Tech%20·%20Backend%20%26%20LLM%20Agents&descAlignY=58&descSize=16" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi,%20I'm%20Qifan%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=M.S.%20CS%20@%20Georgia%20Tech%20-%20Backend%20and%20LLM%20Agents&descAlignY=58&descSize=16" alt="header" />
 </p>
 
 <!-- Typing intro -->
@@ -30,21 +30,43 @@
 - 🔍 I measure what I build: load tests against a baseline, fault injection, and written-down limits
 - 💼 Looking for **Software Engineering Internships** · U.S. Permanent Resident, no sponsorship needed
 
-### 🧰 Tech Stack
+### 🛠 Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,ts,js,react,mysql,postgres,redis,kafka,rabbitmq,docker,aws,linux,git,maven&perline=17" alt="tech stack" />
-</p>
+**Backend**  
+![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![MyBatis](https://img.shields.io/badge/MyBatis-DC382D?style=flat)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat&logo=spring&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=springsecurity&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-005571?style=flat)
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MyBatis-DC382D?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" />
-  <img src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white" />
-</p>
+**AI / LLM**  
+![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=flat&logo=spring&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-Tool_Calling-000000?style=flat)
+![RAG](https://img.shields.io/badge/RAG-Hybrid_Search-5A45FF?style=flat)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat&logo=ffmpeg&logoColor=white)
+
+**Data & Infrastructure**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Alibaba Cloud OSS](https://img.shields.io/badge/Alibaba_Cloud-OSS-FF6A00?style=flat&logo=alibabacloud&logoColor=white)
+
+**Languages & Frontend**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+
+**Engineering**  
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat&logo=flyway&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit_5-25A162?style=flat&logo=junit5&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ### 🚀 Featured Projects
 
