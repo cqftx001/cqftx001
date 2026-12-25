@@ -1,21 +1,12 @@
 ### Hi, I'm Qifan 👋
 
-```console
-qifan@github:~$ whoami
-Qifan Chen · Backend & LLM Agent Engineer · Los Angeles, CA
+<a href="https://github.com/cqftx001"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=2EA043&center=false&vCenter=true&width=620&height=36&lines=%24%20whoami%20%20-%3E%20%20Qifan%2C%20backend%20%26%20LLM%20agent%20engineer;%24%20cat%20stack.txt%20%20-%3E%20%20Java%2C%20Spring%20Boot%2C%20Kafka%2C%20Redis;%24%20cat%20agents.txt%20%20-%3E%20%20tool%20calling%2C%20memory%2C%20RAG%2C%20evals;%24%20.%2Fstatus%20%20-%3E%20%20open%20to%20SWE%20internships" alt="terminal intro" /></a>
 
-qifan@github:~$ cat education.txt
-M.S. Computer Science          Georgia Tech           Jan 2027 – Dec 2028
-M.S. Electrical Engineering    USC                    2023
-
-qifan@github:~$ cat focus.txt
-backend   Java · Spring Boot · Kafka · Redis · MySQL / PostgreSQL
-agents    agent loop · tool calling (MCP) · memory · RAG · evaluation
-habit     load-test against a baseline, inject faults, write down the limits
-
-qifan@github:~$ ./status
-open to Software Engineering Internships
-```
+- 🎓 M.S. in Computer Science at **Georgia Tech** (Jan 2027 – Dec 2028) · M.S. in Electrical Engineering, **USC** (2023)
+- ⚙️ Backend-focused: **Java · Spring Boot**, caching, messaging, consistency under failure
+- 🤖 Building **LLM agents**: agent loops, tool calling (MCP), memory, RAG and evaluation
+- 🔍 I measure what I build: load tests against a baseline, fault injection, and written-down limits
+- 💼 Looking for **Software Engineering Internships**
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=cqftx001&style=flat-square&color=2ea043&labelColor=0d1117&label=profile+views" alt="profile views" />
