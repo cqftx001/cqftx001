@@ -1,4 +1,4 @@
-<img src="./assets/terminal.svg" width="100%" alt="Hi, I'm Qifan. M.S. CS at Georgia Tech, M.S. EE at USC. Backend (Java, Spring Boot) and LLM agents. Looking for SWE internships." />
+<img src="https://raw.githubusercontent.com/cqftx001/cqftx001/main/assets/terminal.svg" width="100%" alt="Hi, I'm Qifan. M.S. CS at Georgia Tech, M.S. EE at USC. Backend (Java, Spring Boot) and LLM agents. Looking for SWE internships." />
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=cqftx001&style=flat-square&color=2ea043&labelColor=0d1117&label=profile+views" alt="profile views" />
