@@ -88,17 +88,14 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cqftx001&theme=tokyonight" alt="profile details" />
-</p>
-
-<p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=cqftx001&theme=tokyonight" alt="stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=cqftx001&theme=tokyonight" alt="top langs" />
-</p>
-
-<p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=cqftx001&theme=tokyonight" alt="repos per language" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=cqftx001&theme=tokyonight&utcOffset=-8" alt="productive time" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=cqftx001&show_icons=true&hide_border=true&theme=github_dark&bg_color=00000000" />
+    <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=cqftx001&show_icons=true&hide_border=true&bg_color=00000000" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=cqftx001&layout=compact&hide_border=true&theme=github_dark&bg_color=00000000" />
+    <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cqftx001&layout=compact&hide_border=true&bg_color=00000000" />
+  </picture>
 </p>
 
 ---
