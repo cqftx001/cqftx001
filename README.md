@@ -1,12 +1,4 @@
-### Hi, I'm Qifan 👋
-
-<a href="https://github.com/cqftx001"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=2EA043&center=false&vCenter=true&width=620&height=36&lines=%24%20whoami%20%20-%3E%20%20Qifan%2C%20backend%20%26%20LLM%20agent%20engineer;%24%20cat%20stack.txt%20%20-%3E%20%20Java%2C%20Spring%20Boot%2C%20Kafka%2C%20Redis;%24%20cat%20agents.txt%20%20-%3E%20%20tool%20calling%2C%20memory%2C%20RAG%2C%20evals;%24%20.%2Fstatus%20%20-%3E%20%20open%20to%20SWE%20internships" alt="terminal intro" /></a>
-
-- 🎓 M.S. in Computer Science at **Georgia Tech** (Jan 2027 – Dec 2028) · M.S. in Electrical Engineering, **USC** (2023)
-- ⚙️ Backend-focused: **Java · Spring Boot**, caching, messaging, consistency under failure
-- 🤖 Building **LLM agents**: agent loops, tool calling (MCP), memory, RAG and evaluation
-- 🔍 I measure what I build: load tests against a baseline, fault injection, and written-down limits
-- 💼 Looking for **Software Engineering Internships**
+<img src="./assets/terminal.svg" width="100%" alt="Hi, I'm Qifan. M.S. CS at Georgia Tech, M.S. EE at USC. Backend (Java, Spring Boot) and LLM agents. Looking for SWE internships." />
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=cqftx001&style=flat-square&color=2ea043&labelColor=0d1117&label=profile+views" alt="profile views" />
