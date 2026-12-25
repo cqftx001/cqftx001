@@ -6,6 +6,10 @@
   <img src="https://img.shields.io/github/stars/cqftx001?style=flat-square&color=2ea043&labelColor=0d1117&label=stars&affiliations=OWNER" alt="stars" />
   <br>
   <a href="https://www.linkedin.com/in/kevin99213"><img src="https://img.shields.io/badge/linkedin-kevin99213-2ea043?style=flat-square&labelColor=0d1117&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <!-- 替换为你的求职邮箱 -->
+<a href="mailto:qifanc666@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact_Me-2ea043?style=flat-square&labelColor=0d1117&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
   <a href="https://leetcode.com/u/RoadtoValley/">
   <img src="https://img.shields.io/badge/LeetCode-RoadtoValley-2ea043?style=flat-square&labelColor=0d1117&logo=leetcode&logoColor=white" alt="LeetCode" />
 </a>
