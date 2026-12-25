@@ -89,12 +89,12 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=cqftx001&show_icons=true&hide_border=true&theme=github_dark&bg_color=00000000" />
-    <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=cqftx001&show_icons=true&hide_border=true&bg_color=00000000" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=cqftx001&theme=github_dark" />
+    <img height="170" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=cqftx001&theme=github" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=cqftx001&layout=compact&hide_border=true&theme=github_dark&bg_color=00000000" />
-    <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cqftx001&layout=compact&hide_border=true&bg_color=00000000" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=cqftx001&theme=github_dark" />
+    <img height="170" alt="Top languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=cqftx001&theme=github" />
   </picture>
 </p>
 
