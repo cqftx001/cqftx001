@@ -29,9 +29,12 @@
 ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat&logo=spring&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=springsecurity&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-005571?style=flat)
 
 **AI / LLM**  
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=flat&logo=spring&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-Tool_Calling-000000?style=flat)
 ![RAG](https://img.shields.io/badge/RAG-Hybrid_Search-5A45FF?style=flat)
@@ -62,8 +65,8 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🎬&nbsp;[**StreamHub**](https://github.com/cqftx001/StreamHub) | High-concurrency short-video feed backend: hybrid push/pull following feed, parallel-recall recommendation with degradation, sharded Redis like counters with write-behind to MySQL, two-level video detail cache, isolated FFmpeg transcoding. Every core feature load-tested with k6 against a baseline and fault-injected (killed consumers, Kafka outage, added latency). Hybrid fan-out: **5,001 → 1** feed writes per post<br>高并发短视频 Feed 后端：推拉结合的关注流、带降级的多路召回推荐流、分片 Redis 点赞计数 + 异步落库、两级缓存的视频详情、隔离的转码服务。每个核心功能都用 k6 对照基线压测，并做了故障注入（杀消费者、停 Kafka、注入延迟）；推拉结合后单次发布的 Feed 写入从 **5,001 降到 1** | `Spring Boot 4` `Kafka` `Redis Cluster` `MySQL` `k6` |
-| 🧭&nbsp;[**Polaris**](https://github.com/cqftx001/Polaris)&nbsp;🚧 | Personal learning agent: a self-built single-agent runtime (agent loop, tool calling, context engineering, permissions), three-layer memory, and LangGraph workflows for lecture study and topic research. In progress<br>个人学习 Agent：自研单 Agent 运行时（Agent 循环、工具调用、上下文工程、权限），三层记忆，以及用 LangGraph 编排的课程学习和专题调研工作流；开发中 | `Python` `FastAPI` `LangGraph` `PostgreSQL` `Redis` |
+| 🌊&nbsp;[**Aquarius**](https://github.com/cqftx001/Aquarius) | High-concurrency short-video feed backend: hybrid push/pull following feed, parallel-recall recommendation with degradation, sharded Redis like counters with write-behind to MySQL, two-level video detail cache, isolated FFmpeg transcoding. Every core feature load-tested with k6 against a baseline and fault-injected (killed consumers, Kafka outage, added latency). Hybrid fan-out: **5,001 → 1** feed writes per post<br>高并发短视频 Feed 后端：推拉结合的关注流、带降级的多路召回推荐流、分片 Redis 点赞计数 + 异步落库、两级缓存的视频详情、隔离的转码服务。每个核心功能都用 k6 对照基线压测，并做了故障注入（杀消费者、停 Kafka、注入延迟）；推拉结合后单次发布的 Feed 写入从 **5,001 降到 1** | `Spring Boot 4` `Kafka` `Redis Cluster` `MySQL` `k6` |
+| 🧭&nbsp;[**Polaris**](https://github.com/cqftx001/Polaris) | Crash-recoverable personal AI agent platform: its own agent runtime with a PostgreSQL execution journal, idempotent tool calls, a taint rule against prompt injection, three-layer memory, hybrid RAG with checked citations, LangGraph workflows, and MCP plugins. Notification delivered exactly once in **10 of 10** fault scenarios; cross-session accuracy **17.5% → 95%** with full memory<br>可中断恢复的个人 AI Agent 平台：自研 Agent Runtime + PostgreSQL 执行日志、幂等工具调用、防提示注入的污点规则、三层记忆、带引用校验的混合检索 RAG、LangGraph 工作流和 MCP 插件。10 个故障场景中通知 **10/10** 恰好送达一次；完整记忆下跨会话正确率 **17.5% → 95%** | `Python` `FastAPI` `LangGraph` `PostgreSQL` `pgvector` `MCP` |
 
 ### 🤖 Agent Projects
 
